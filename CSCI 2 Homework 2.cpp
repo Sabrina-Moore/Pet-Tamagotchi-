@@ -1,6 +1,6 @@
 // CSCI 2 Homework 2.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //Sabrina Moore Homework 2 
-// Fix the TODO lines and answer the associated questions (typed directly into the text box in canvas)
+// Fix the TODO lines 
 
 #include <iostream>
 #include <string>
@@ -14,8 +14,8 @@ public:
     void eat(int amt);
     void play();
     string name() const;
-    int health() const; //for questions, delcare this private
-    bool alive() const; //for questions, remove const
+    int health() const; 
+    bool alive() const;
 private:
     string m_name;
     int m_health;
@@ -29,7 +29,7 @@ Pet::Pet(string nm, int initialHealth)
     m_health = initialHealth;
 }
 
-void Pet::eat(int amt) //for questions: comment out this function 
+void Pet::eat(int amt)
 {
     //Increase the pet's health by the amount
     m_health += amt;
@@ -53,7 +53,7 @@ int Pet::health() const
     return m_health; 
 }
 
-bool Pet::alive() const //for questions: remove const
+bool Pet::alive() const 
 {
     // TODO - Done: Return whether pet is alive.  (A pet is alive if
     // its health is greater than zero.) 
@@ -99,7 +99,7 @@ void careFor(Pet* p, int d)
 int main()
 {
     Pet* myPets[2];
-    myPets[0] = new Pet("Fluffy", 2); //for questions: replace with myPets[0] = new Pet("Fluffy"); or myPets[0] = new Pet
+    myPets[0] = new Pet("Fluffy", 2); 
     myPets[1] = new Pet("Frisky", 4);
     for (int day = 1; day <= 9; day++)
     {
